@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hola, soy Gabriel Ibacache 👋
 
-<!--
-**Gabozuelo/Gabozuelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador fullstack en formación, egresado del Bootcamp Fullstack Java Trainee de Alkemy / Talento Digital Chile.
 
-Here are some ideas to get you started:
+Me metí al mundo del desarrollo después de años en diseño digital. Todavía estoy aprendiendo, pero ya tengo proyectos reales funcionando.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Stack
+
+**Backend**
+Java · Spring Boot · Spring MVC · Spring Security · Spring Data JPA · Servlets · JSP · JDBC
+
+**Base de datos**
+MySQL · PostgreSQL
+
+**Frontend**
+HTML · CSS · Bootstrap · Thymeleaf · jQuery
+
+**Herramientas**
+Git · Maven · Eclipse · Postman · Tomcat
+
+---
+
+## 📁 Proyectos
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| SpringEduManager | Plataforma de gestión académica con CRUD, roles y REST API | Spring Boot · MySQL · Thymeleaf |
+| Biblioteca Digital UNTEC | Sistema de gestión de libros con Java EE | Servlets · JSP · MySQL |
+| Alke Wallet | Billetera digital frontend | HTML · CSS · Bootstrap · jQuery |
+
+---
+
+## 📫 Contacto
+
+- 📧 tu-correo@gmail.com
+
+---
+
+*Buscando primera oportunidad como trainee o junior en desarrollo o soporte técnico.*
