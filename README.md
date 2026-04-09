@@ -34,7 +34,7 @@ Git · Maven · Eclipse · Postman · Tomcat
 
 ## 📫 Contacto
 
-- 📧 tu-correo@gmail.com
+- 📧 gic003@alumnos.ucn.cl
 
 ---
 
